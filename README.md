@@ -10,6 +10,8 @@
 
 <a href="https://github.com/TejasKadam001/Oink/releases/latest"><img src="art/download.svg" width="280" alt="Download for Android"></a>
 
+<p><a href="https://tejaskadam001.github.io/Oink/"><b>See it move on the website</b></a></p>
+
 <sub>Android 8 or newer &nbsp;·&nbsp; about 71 MB &nbsp;·&nbsp; no account needed</sub>
 
 <br><br>
