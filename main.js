@@ -46,7 +46,11 @@ screen($('#snout'),(x,o,t)=>{const {w,h}=o;x.clearRect(0,0,w,h);if(H.zoom>=1)ret
  const a=still?1:beat(t,0),b=still?.4:beat(t,2.1);
  snout(x,lerp(11+11*a,21,clamp(z*3)),lerp(11+11*b,14,clamp(z*3)),mouse.sx*1.7*quiet,mouse.sy*1.5*quiet);x.restore()});
 $('#snout').addEventListener('click',()=>{H.rings.push({a:0},{a:-.18});gsap.fromTo(H,{poke:1},{poke:0,duration:1.1,ease:'elastic.out(1.1,.35)'})});
-screen($('#snout2'),(x,o,t)=>{const {w,h}=o,m=small(),s=m?w/60:Math.min(w/86,h/58);x.clearRect(0,0,w,h);x.save();x.translate(m?w*.5:w*.8,m?h*.24:h*.52);x.rotate(still?0:.05*Math.sin(t*2.6));x.translate(mouse.sx*16,mouse.sy*12+(still?0:Math.abs(Math.sin(t*2.6))*-10));x.scale(s,s);x.translate(-54,-54.5);snout(x,11+11*(still?1:beat(t,.4)),11+11*(still?.4:beat(t,2.6)),mouse.sx*1.8,mouse.sy*1.5);x.restore()});
+screen($('#snout2'),(x,o,t)=>{const {w,h}=o,m=small(),s=m?w/60:Math.min(w/86,h/58);x.clearRect(0,0,w,h);x.save();x.translate(m?w*.5:w*.8,m?w*.52:h*.52);x.rotate(still?0:.05*Math.sin(t*2.6));x.translate(mouse.sx*16,mouse.sy*12+(still?0:Math.abs(Math.sin(t*2.6))*-10));x.scale(s,s);x.translate(-54,-54.5);snout(x,11+11*(still?1:beat(t,.4)),11+11*(still?.4:beat(t,2.6)),mouse.sx*1.8,mouse.sy*1.5);x.restore()});
+
+/* Offer the right app first */
+const OS=/android/i.test(navigator.userAgent)?'android':/windows/i.test(navigator.userAgent)?'windows':/macintosh/i.test(navigator.userAgent)&&navigator.maxTouchPoints<2?'mac':'android';
+{const p=$(`.pick[data-os=${OS}]`),b=$('.intro .btn');p.classList.add('on');p.parentElement.prepend(p);b.href=p.href;$('span',b).textContent='Download for '+$('b',p).textContent}
 
 /* The two songs */
 const M={scroll:still?1:0,over:null,head:-1},hgt=(i,s)=>{const b=i%4===0?1:i%2===0?.62:.38;return b*(.72+.28*Math.abs(Math.sin(i*1.37+s)))};
@@ -126,7 +130,10 @@ if(!still){
  /* Closing the gap */
  gsap.to(M,{scroll:1,ease:'power1.inOut',scrollTrigger:{trigger:'.mix',start:'top 20%',end:'bottom 130%',scrub:true}});
  gsap.from('.mix h2,.mix .lead',{y:60,opacity:0,duration:1,stagger:.12,ease:'power3.out',scrollTrigger:{trigger:'.mix',start:'top 55%'}});
- for(const s of ['.match','.more','.last'])gsap.from($$(`${s} h2,${s} .lead,${s} .moods,${s} .row`),{y:60,opacity:0,duration:1,stagger:.1,ease:'power3.out',scrollTrigger:{trigger:s,start:'top 70%'}});
+ for(const s of ['.match','.desk','.more','.last'])gsap.from($$(`${s} h2,${s} .lead,${s} .moods,${s} .pick,${s} .help,${s} .qr`),{y:60,opacity:0,duration:1,stagger:.1,ease:'power3.out',scrollTrigger:{trigger:s,start:'top 70%'}});
+ /* The computer window stands up as it comes into view */
+ gsap.fromTo('.desk .screen',{rotationX:32,scale:.86,y:90},{rotationX:0,scale:1,y:0,ease:'none',scrollTrigger:{trigger:'.desk .screen',start:'top bottom',end:'top 22%',scrub:true}});
+ $('.help').addEventListener('toggle',()=>ScrollTrigger.refresh());
  ScrollTrigger.create({trigger:'.field',start:'top 55%',once:true,onEnter:()=>{if(mood<0)arrange(0)}});
  $$('.c').forEach(c=>gsap.from(c,{y:110,scale:.94,opacity:0,duration:1.1,ease:'power3.out',scrollTrigger:{trigger:c,start:'top 88%'}}));
  /* Each card plays its story only while visible */
@@ -144,4 +151,4 @@ if(!still){
  document.fonts.ready.then(()=>ScrollTrigger.refresh());
 }
 /* GitHub counts downloads of every version. Shown once the number is worth showing. */
-new IntersectionObserver((e,o)=>{if(!e[0].isIntersecting)return;o.disconnect();fetch('https://api.github.com/repos/TejasKadam001/Oink/releases?per_page=100').then(r=>r.ok?r.json():[]).then(l=>{const n=l.flatMap(r=>r.assets).filter(a=>a.name.endsWith('.apk')).reduce((s,a)=>s+a.download_count,0);if(n>=100){const c=$('.count');c.hidden=false;c.textContent=n.toLocaleString('en')+' downloads so far'}}).catch(()=>{})}).observe($('.end'));
+new IntersectionObserver((e,o)=>{if(!e[0].isIntersecting)return;o.disconnect();fetch('https://api.github.com/repos/TejasKadam001/Oink/releases?per_page=100').then(r=>r.ok?r.json():[]).then(l=>{const n=l.flatMap(r=>r.assets).filter(a=>/\.(apk|dmg|exe)$/.test(a.name)).reduce((s,a)=>s+a.download_count,0);if(n>=100){const c=$('.count');c.hidden=false;c.textContent=n.toLocaleString('en')+' downloads so far'}}).catch(()=>{})}).observe($('.end'));
