@@ -6,13 +6,15 @@
 
 <h3>Music that never stops for a breath.</h3>
 
-<p>A pitch-black Android music player that mixes your songs like a DJ,<br>and always knows what should come next.</p>
+<p>A pitch-black music player for Android, Mac and Windows that mixes<br>your songs like a DJ, and always knows what should come next.</p>
 
-<a href="https://github.com/TejasKadam001/Oink/releases/latest"><img src="art/download.svg" width="280" alt="Download for Android"></a>
+<a href="https://github.com/TejasKadam001/Oink/releases/latest/download/Oink.apk"><img src="art/download.svg" width="260" alt="Download for Android"></a>
+<a href="https://github.com/TejasKadam001/Oink/releases/latest/download/Oink-Mac.dmg"><img src="art/download-mac.svg" width="260" alt="Download for Mac"></a>
+<a href="https://github.com/TejasKadam001/Oink/releases/latest/download/Oink-Windows.exe"><img src="art/download-windows.svg" width="260" alt="Download for Windows"></a>
 
 <p><a href="https://tejaskadam001.github.io/Oink/"><b>See it move on the website</b></a></p>
 
-<sub>Android 8 or newer &nbsp;·&nbsp; about 71 MB &nbsp;·&nbsp; no account needed</sub>
+<sub>Android 8 or newer &nbsp;·&nbsp; Mac with Apple silicon, macOS 14 or newer &nbsp;·&nbsp; 64-bit Windows 10 or 11<br>No account needed</sub>
 
 <br><br>
 
@@ -43,6 +45,19 @@ Pick one song and Oink builds the rest of the queue around it, matching **langua
 
 <br>
 
+## Now on your computer
+
+The Mac and Windows apps are new, with the same mixing and the same matching as on the phone, plus a few things of their own.
+
+<img src="art/desk.webp" width="100%" alt="Oink on a computer: the library, daily mixes, a box for making a mix, and the queue">
+
+- **Make me a mix.** Type a few words or pick a mood, choose 15 minutes to 2 hours, and it starts playing.
+- **Blend two artists.** One playlist from two artists you like, with songs that sit between them.
+- **A Home that keeps going.** About 40 rows of albums, playlists and artists, chosen from what you play.
+- **Your week.** Minutes played, your top artist and the song you had on repeat.
+
+<br>
+
 ## Everything else you'd want
 
 <table>
@@ -50,7 +65,7 @@ Pick one song and Oink builds the rest of the queue around it, matching **langua
 <td width="50%" valign="top">
 
 ### Daily mixes
-Fresh playlists every day, built on your phone from what you play.
+Fresh playlists every day, built on your device from what you play.
 
 </td>
 <td width="50%" valign="top">
@@ -78,13 +93,13 @@ Paste a Spotify or YouTube playlist link and it's in your library, up to 100 son
 <td valign="top">
 
 ### Widgets
-Dark home screen widgets for what's playing, or just the cover.
+Slim Android home screen widgets in the colours of the cover.
 
 </td>
 <td valign="top">
 
 ### Skip from your pocket
-Press volume up twice for the next song, down twice for the previous one. Switch it on in Settings.
+On Android, press volume up twice for the next song, down twice for the previous one. Switch it on in Settings.
 
 </td>
 </tr>
@@ -98,7 +113,7 @@ Pick the audio quality, tune the equalizer, set a sleep timer.
 <td valign="top">
 
 ### Jam <sup>beta</sup>
-Play the same song on several phones over one Wi-Fi network.
+Phones and computers on one Wi-Fi network play the same song together. Everyone needs the newest version.
 
 </td>
 </tr>
@@ -108,21 +123,23 @@ Play the same song on several phones over one Wi-Fi network.
 
 ## Get it in a minute
 
-1. [Open the latest release](https://github.com/TejasKadam001/Oink/releases/latest) on your phone and download the `.apk` file.
-2. Open it. If Android asks, allow installs from your browser.
-3. Press play.
+**Android.** Download [Oink.apk](https://github.com/TejasKadam001/Oink/releases/latest/download/Oink.apk) on your phone and open it. If Android asks, allow installs from your browser. After that, new versions show up inside the app: tap **Update** and that's it.
 
-You only do this once. New versions show up inside the app, each with its own name and a short list of what's new. Tap **Update** and that's it.
+**Mac.** Open [Oink-Mac.dmg](https://github.com/TejasKadam001/Oink/releases/latest/download/Oink-Mac.dmg) and drag Oink into Applications. If macOS says it cannot check the app, open System Settings, choose **Privacy & Security**, then **Open Anyway**.
+
+**Windows.** Run [Oink-Windows.exe](https://github.com/TejasKadam001/Oink/releases/latest/download/Oink-Windows.exe). If Windows shows a warning, choose **More info**, then **Run anyway**.
+
+The warnings appear because Oink is a free project and is not registered with Apple or Microsoft. The computer apps do not update themselves yet, so come back here for new versions.
 
 <br>
 
 ## Questions
 
 **Do I need an account?**<br>
-No. Pick a name, or skip that too. Your profile stays on your phone.
+No. Pick a name, or skip that too. Your profile stays on your device.
 
 **Is there an iPhone version?**<br>
-No, Oink is for Android only.
+No. Oink runs on Android, Mac and Windows.
 
 **Where does the music come from?**<br>
 Songs are matched and played through YouTube Music, so what you can play depends on what's available there.
