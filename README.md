@@ -10,7 +10,7 @@
 
 <a href="https://github.com/TejasKadam001/Oink/releases/latest/download/Oink.apk"><img src="art/download.svg" width="260" alt="Download for Android"></a>
 <a href="https://github.com/TejasKadam001/Oink/releases/latest/download/Oink-Mac.dmg"><img src="art/download-mac.svg" width="260" alt="Download for Mac"></a>
-<a href="https://github.com/TejasKadam001/Oink/releases/latest/download/Oink-Windows.exe"><img src="art/download-windows.svg" width="260" alt="Download for Windows"></a>
+<a href="https://github.com/TejasKadam001/Oink/releases/latest/download/Oink-Windows.exe"><img src="art/download-windows.svg" width="279" alt="Download for Windows"></a>
 
 <p><a href="https://tejaskadam001.github.io/Oink/"><b>See it move on the website</b></a></p>
 
