@@ -117,6 +117,20 @@ Phones and computers on one Wi-Fi network play the same song together. Everyone 
 
 </td>
 </tr>
+<tr>
+<td valign="top">
+
+### One library everywhere
+Sign up once, and your likes, playlists and history are the same on Android, Mac and Windows. It syncs by itself.
+
+</td>
+<td valign="top">
+
+### Smart Shuffle
+Your playlist, with a song that fits slipped in after every third one. Heard enough of a song? Hide it.
+
+</td>
+</tr>
 </table>
 
 <br>
@@ -136,7 +150,7 @@ The warnings appear because Oink is a free project and is not registered with Ap
 ## Questions
 
 **Do I need an account?**<br>
-No. Pick a name, or skip that too. Your profile stays on your device.
+No. Without one, everything stays on your device. Sign up with an email if you want your liked songs, playlists and history on your phone and computer alike.
 
 **Is there an iPhone version?**<br>
 No. Oink runs on Android, Mac and Windows.
